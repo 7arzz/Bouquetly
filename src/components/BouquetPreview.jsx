@@ -14,11 +14,11 @@ const POSITIONS = [
   { x: -50, y: -6, scale: 0.84, rotate: -10 },
   { x: 22, y: -10, scale: 0.88, rotate: 6 },
   { x: 82, y: -4, scale: 0.82, rotate: 26 },
-  { x: -88, y: 10, scale: 0.80, rotate: -28 },
+  { x: -88, y: 10, scale: 0.8, rotate: -28 },
   { x: -22, y: 14, scale: 0.85, rotate: -5 },
   { x: 50, y: 16, scale: 0.82, rotate: 15 },
   { x: -62, y: 34, scale: 0.78, rotate: -18 },
-  { x: 8, y: 38, scale: 0.80, rotate: 5 },
+  { x: 8, y: 38, scale: 0.8, rotate: 5 },
   { x: 65, y: 40, scale: 0.76, rotate: 24 },
 ];
 
@@ -60,7 +60,11 @@ const BouquetPreview = ({ selectedFlowers, wrapper, letter }) => {
           >
             <div className="text-white/20 text-center italic border-2 border-dashed border-white/10 rounded-3xl p-10 flex flex-col items-center justify-center gap-3">
               <span className="text-4xl">💐</span>
-              <span>Pick some flowers<br />to start your bouquet</span>
+              <span>
+                Pick some flowers
+                <br />
+                to start your bouquet
+              </span>
             </div>
           </motion.div>
         )}
@@ -103,13 +107,28 @@ const BouquetPreview = ({ selectedFlowers, wrapper, letter }) => {
               <stop offset="100%" stopColor="rgba(0,0,0,0.2)" />
             </linearGradient>
             <filter id="softShadow">
-              <feDropShadow dx="0" dy="3" stdDeviation="5" floodColor="rgba(0,0,0,0.3)" />
+              <feDropShadow
+                dx="0"
+                dy="3"
+                stdDeviation="5"
+                floodColor="rgba(0,0,0,0.3)"
+              />
             </filter>
             <filter id="strongShadow">
-              <feDropShadow dx="0" dy="5" stdDeviation="8" floodColor="rgba(0,0,0,0.4)" />
+              <feDropShadow
+                dx="0"
+                dy="5"
+                stdDeviation="8"
+                floodColor="rgba(0,0,0,0.4)"
+              />
             </filter>
             <filter id="flowerShadow">
-              <feDropShadow dx="0" dy="4" stdDeviation="6" floodColor="rgba(0,0,0,0.5)" />
+              <feDropShadow
+                dx="0"
+                dy="4"
+                stdDeviation="6"
+                floodColor="rgba(0,0,0,0.5)"
+              />
             </filter>
             <clipPath id="flowerClip">
               <ellipse cx="160" cy="165" rx="120" ry="110" />
@@ -145,10 +164,22 @@ const BouquetPreview = ({ selectedFlowers, wrapper, letter }) => {
                 {/* BACK WRAP */}
                 <g filter="url(#softShadow)">
                   {/* Outer large back wrap */}
-                  <path d="M 160 375 C 10 200, -20 50, 40 10 C 90 -20, 140 20, 160 50 C 180 20, 230 -20, 280 10 C 340 50, 310 200, 160 375 Z" fill={pl} opacity="0.6" stroke="rgba(255,255,255,0.15)" strokeWidth="1" />
-                  
+                  <path
+                    d="M 160 375 C 10 200, -20 50, 40 10 C 90 -20, 140 20, 160 50 C 180 20, 230 -20, 280 10 C 340 50, 310 200, 160 375 Z"
+                    fill={pl}
+                    opacity="0.6"
+                    stroke="rgba(255,255,255,0.15)"
+                    strokeWidth="1"
+                  />
+
                   {/* Inner back wrap layer */}
-                  <path d="M 160 370 C 40 220, 10 70, 60 20 C 100 -10, 140 30, 160 60 C 180 30, 220 -10, 260 20 C 310 70, 280 220, 160 370 Z" fill={pc} opacity="0.8" stroke="rgba(255,255,255,0.2)" strokeWidth="1" />
+                  <path
+                    d="M 160 370 C 40 220, 10 70, 60 20 C 100 -10, 140 30, 160 60 C 180 30, 220 -10, 260 20 C 310 70, 280 220, 160 370 Z"
+                    fill={pc}
+                    opacity="0.8"
+                    stroke="rgba(255,255,255,0.2)"
+                    strokeWidth="1"
+                  />
                 </g>
               </>
             )}
@@ -161,16 +192,46 @@ const BouquetPreview = ({ selectedFlowers, wrapper, letter }) => {
             <g transform="translate(160, 280) scale(1.15) translate(-160, -280)">
               <g filter="url(#strongShadow)">
                 {/* Left large fold */}
-                <path d="M 160 380 L 140 380 C 40 250, 20 120, 70 80 C 100 50, 140 80, 160 110 L 160 380 Z" fill={pl} opacity="0.95" stroke="rgba(255,255,255,0.2)" strokeWidth="1" />
-                <path d="M 160 380 L 140 380 C 40 250, 20 120, 70 80 C 100 50, 140 80, 160 110 L 160 380 Z" fill="url(#wrapShadowGrad)" opacity="0.4" />
-                
+                <path
+                  d="M 160 380 L 140 380 C 40 250, 20 120, 70 80 C 100 50, 140 80, 160 110 L 160 380 Z"
+                  fill={pl}
+                  opacity="0.95"
+                  stroke="rgba(255,255,255,0.2)"
+                  strokeWidth="1"
+                />
+                <path
+                  d="M 160 380 L 140 380 C 40 250, 20 120, 70 80 C 100 50, 140 80, 160 110 L 160 380 Z"
+                  fill="url(#wrapShadowGrad)"
+                  opacity="0.4"
+                />
+
                 {/* Right large fold overlapping */}
-                <path d="M 160 380 L 180 380 C 280 250, 300 120, 250 80 C 220 50, 180 80, 160 110 L 160 380 Z" fill={pc} opacity="0.95" stroke="rgba(255,255,255,0.2)" strokeWidth="1" />
-                <path d="M 160 380 L 180 380 C 280 250, 300 120, 250 80 C 220 50, 180 80, 160 110 L 160 380 Z" fill="url(#wrapShadowGrad)" opacity="0.3" />
+                <path
+                  d="M 160 380 L 180 380 C 280 250, 300 120, 250 80 C 220 50, 180 80, 160 110 L 160 380 Z"
+                  fill={pc}
+                  opacity="0.95"
+                  stroke="rgba(255,255,255,0.2)"
+                  strokeWidth="1"
+                />
+                <path
+                  d="M 160 380 L 180 380 C 280 250, 300 120, 250 80 C 220 50, 180 80, 160 110 L 160 380 Z"
+                  fill="url(#wrapShadowGrad)"
+                  opacity="0.3"
+                />
 
                 {/* Center lower folded triangle (the tie point cover) */}
-                <path d="M 160 410 C 100 360, 110 250, 160 220 C 210 250, 220 360, 160 410 Z" fill={pl} opacity="1" stroke="rgba(255,255,255,0.3)" strokeWidth="1" />
-                <path d="M 160 410 C 100 360, 110 250, 160 220 C 210 250, 220 360, 160 410 Z" fill="url(#foldHighlight)" opacity="0.5" />
+                <path
+                  d="M 160 410 C 100 360, 110 250, 160 220 C 210 250, 220 360, 160 410 Z"
+                  fill={pl}
+                  opacity="1"
+                  stroke="rgba(255,255,255,0.3)"
+                  strokeWidth="1"
+                />
+                <path
+                  d="M 160 410 C 100 360, 110 250, 160 220 C 210 250, 220 360, 160 410 Z"
+                  fill="url(#foldHighlight)"
+                  opacity="0.5"
+                />
               </g>
             </g>
           )}
@@ -179,11 +240,23 @@ const BouquetPreview = ({ selectedFlowers, wrapper, letter }) => {
           {!wrapper?.image && (
             <g transform="translate(160, 280) scale(1.15) translate(-160, -280)">
               <g filter="url(#softShadow)">
-                <path d="M 140 380 C 130 450, 135 550, 145 560 L 175 560 C 185 550, 190 450, 180 380 Z" fill={pd} />
-                <path d="M 140 380 C 130 450, 135 550, 145 560 L 175 560 C 185 550, 190 450, 180 380 Z" fill="url(#handleGrad)" />
+                <path
+                  d="M 140 380 C 130 450, 135 550, 145 560 L 175 560 C 185 550, 190 450, 180 380 Z"
+                  fill={pd}
+                />
+                <path
+                  d="M 140 380 C 130 450, 135 550, 145 560 L 175 560 C 185 550, 190 450, 180 380 Z"
+                  fill="url(#handleGrad)"
+                />
                 {/* Gather creases */}
                 {[145, 152, 160, 168, 175].map((x, i) => (
-                  <path key={i} d={`M ${x} 380 C ${x-5} 450, ${x} 550, ${x} 560`} fill="none" stroke="rgba(0,0,0,0.15)" strokeWidth="1" />
+                  <path
+                    key={i}
+                    d={`M ${x} 380 C ${x - 5} 450, ${x} 550, ${x} 560`}
+                    fill="none"
+                    stroke="rgba(0,0,0,0.15)"
+                    strokeWidth="1"
+                  />
                 ))}
               </g>
             </g>
@@ -192,23 +265,34 @@ const BouquetPreview = ({ selectedFlowers, wrapper, letter }) => {
           {/* FLOWERS */}
           <g clipPath="url(#flowerClip)">
             {selectedFlowers.map((flower, i) => {
-              const pos = POSITIONS[i] || { x: 0, y: 0, scale: 0.78, rotate: 0 };
+              const pos = POSITIONS[i] || {
+                x: 0,
+                y: 0,
+                scale: 0.78,
+                rotate: 0,
+              };
               return (
                 <motion.g
                   key={i}
-                  initial={{ opacity: 0, scale: 0, x: cx0 + pos.x, y: cy0 + pos.y, rotate: pos.rotate }}
-                  animate={{ 
-                    opacity: 1, 
+                  initial={{
+                    opacity: 0,
+                    scale: 0,
+                    x: cx0 + pos.x,
+                    y: cy0 + pos.y,
+                    rotate: pos.rotate,
+                  }}
+                  animate={{
+                    opacity: 1,
                     scale: pos.scale,
                     x: cx0 + pos.x,
                     y: cy0 + pos.y,
-                    rotate: pos.rotate
+                    rotate: pos.rotate,
                   }}
-                  transition={{ 
-                    delay: i * 0.05, 
-                    type: "spring", 
-                    stiffness: 200, 
-                    damping: 20 
+                  transition={{
+                    delay: i * 0.05,
+                    type: "spring",
+                    stiffness: 200,
+                    damping: 20,
                   }}
                   filter="url(#flowerShadow)"
                 >
@@ -233,8 +317,12 @@ const BouquetPreview = ({ selectedFlowers, wrapper, letter }) => {
                   {letter}
                 </p>
                 {/* Decorative elements */}
-                <div className="absolute top-1 right-1 text-[8px] opacity-20">✨</div>
-                <div className="absolute bottom-1 left-1 text-[8px] opacity-20">✨</div>
+                <div className="absolute top-1 right-1 text-[8px] opacity-20">
+                  ✨
+                </div>
+                <div className="absolute bottom-1 left-1 text-[8px] opacity-20">
+                  ✨
+                </div>
               </div>
             </motion.foreignObject>
           )}
@@ -242,23 +330,63 @@ const BouquetPreview = ({ selectedFlowers, wrapper, letter }) => {
           {/* RIBBON */}
           <g filter="url(#flowerShadow)">
             {/* Tails */}
-            <path d="M 160 380 Q 120 480, 80 550 Q 110 530, 140 550 Q 150 450, 160 380 Z" fill={rc} opacity="0.9" />
-            <path d="M 160 380 Q 200 480, 240 550 Q 210 530, 180 550 Q 170 450, 160 380 Z" fill={rc} opacity="0.9" />
+            <path
+              d="M 160 380 Q 120 480, 80 550 Q 110 530, 140 550 Q 150 450, 160 380 Z"
+              fill={rc}
+              opacity="0.9"
+            />
+            <path
+              d="M 160 380 Q 200 480, 240 550 Q 210 530, 180 550 Q 170 450, 160 380 Z"
+              fill={rc}
+              opacity="0.9"
+            />
             {/* Tails highlight/shadow */}
-            <path d="M 160 380 Q 120 480, 80 550 Q 110 530, 140 550 Q 150 450, 160 380 Z" fill="url(#ribbonGrad)" opacity="0.6" />
-            <path d="M 160 380 Q 200 480, 240 550 Q 210 530, 180 550 Q 170 450, 160 380 Z" fill="url(#ribbonGrad)" opacity="0.6" />
-            
+            <path
+              d="M 160 380 Q 120 480, 80 550 Q 110 530, 140 550 Q 150 450, 160 380 Z"
+              fill="url(#ribbonGrad)"
+              opacity="0.6"
+            />
+            <path
+              d="M 160 380 Q 200 480, 240 550 Q 210 530, 180 550 Q 170 450, 160 380 Z"
+              fill="url(#ribbonGrad)"
+              opacity="0.6"
+            />
+
             {/* Loops */}
-            <path d="M 160 380 C 110 350, 60 370, 80 400 C 100 430, 150 400, 160 380 Z" fill={rc} />
-            <path d="M 160 380 C 210 350, 260 370, 240 400 C 220 430, 170 400, 160 380 Z" fill={rc} />
+            <path
+              d="M 160 380 C 110 350, 60 370, 80 400 C 100 430, 150 400, 160 380 Z"
+              fill={rc}
+            />
+            <path
+              d="M 160 380 C 210 350, 260 370, 240 400 C 220 430, 170 400, 160 380 Z"
+              fill={rc}
+            />
             {/* Loop inner shadow */}
-            <path d="M 160 380 C 110 350, 60 370, 80 400 C 100 430, 150 400, 160 380 Z" fill="rgba(0,0,0,0.15)" />
-            <path d="M 160 380 C 210 350, 260 370, 240 400 C 220 430, 170 400, 160 380 Z" fill="rgba(0,0,0,0.15)" />
+            <path
+              d="M 160 380 C 110 350, 60 370, 80 400 C 100 430, 150 400, 160 380 Z"
+              fill="rgba(0,0,0,0.15)"
+            />
+            <path
+              d="M 160 380 C 210 350, 260 370, 240 400 C 220 430, 170 400, 160 380 Z"
+              fill="rgba(0,0,0,0.15)"
+            />
             {/* Center knot */}
             <ellipse cx="160" cy="380" rx="14" ry="10" fill={rc} />
-            <ellipse cx="160" cy="380" rx="14" ry="10" fill="url(#ribbonGrad)" />
+            <ellipse
+              cx="160"
+              cy="380"
+              rx="14"
+              ry="10"
+              fill="url(#ribbonGrad)"
+            />
             {/* Pearl */}
-            <circle cx="160" cy="380" r="4" fill="#ffffff" filter="url(#softShadow)" />
+            <circle
+              cx="160"
+              cy="380"
+              r="4"
+              fill="#ffffff"
+              filter="url(#softShadow)"
+            />
           </g>
         </motion.svg>
       )}
