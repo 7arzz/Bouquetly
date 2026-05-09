@@ -8,7 +8,7 @@ const LandingPage = () => {
   const navigate = useNavigate();
 
   return (
-    <div className="relative min-height-screen w-full flex flex-col items-center justify-center px-6 overflow-hidden">
+    <div className="relative min-h-screen w-full flex flex-col items-center justify-center px-6 overflow-hidden">
       <FlowerParticle />
       
       <motion.div 

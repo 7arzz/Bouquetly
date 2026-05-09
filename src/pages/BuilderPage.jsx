@@ -94,7 +94,7 @@ const BuilderPage = () => {
 
         {/* Center/Right Panel: Preview & Letter */}
         <div className="lg:col-span-8 flex flex-col gap-6">
-          <GlassCard className="relative overflow-hidden min-h-[650px] flex items-center justify-center bg-gradient-to-b from-black/20 to-transparent">
+          <GlassCard className="relative overflow-hidden min-h-[450px] md:min-h-[650px] flex items-center justify-center bg-gradient-to-b from-black/20 to-transparent">
             <div className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-72 h-72 bg-accent-purple/5 rounded-full blur-[120px]"></div>
             
             <BouquetPreview 

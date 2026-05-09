@@ -74,10 +74,8 @@ const BouquetPreview = ({ selectedFlowers, wrapper, letter }) => {
         <motion.svg
           initial={{ opacity: 0, scale: 0.95 }}
           animate={{ opacity: 1, scale: 1 }}
-          className="bouquet-svg drop-shadow-[0_20px_60px_rgba(0,0,0,0.5)]"
+          className="w-full h-auto max-w-[400px] drop-shadow-[0_20px_60px_rgba(0,0,0,0.5)]"
           viewBox="0 0 320 560"
-          width="320"
-          height="560"
           xmlns="http://www.w3.org/2000/svg"
         >
           <defs>

@@ -83,7 +83,7 @@ const ViewerPage = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 1.2, duration: 0.6 }}
-            className="w-full max-w-sm mt-4"
+            className="w-full max-w-sm mt-4 px-2"
           >
             <div className="bg-white/95 rounded-2xl p-8 shadow-2xl border border-white/50 relative overflow-hidden">
               {/* Decorative corner */}
